@@ -4,7 +4,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Status: Active](https://img.shields.io/badge/status-active-brightgreen.svg)](https://ask.igwn.org/)
 
-**Español:** [Ver versión en español](#-aprendizaje-de-ondas-gravitacionales-viaje-de-ciencia-de-datos)
+**🌍 Languages / Idiomas:** [English](README.md)   [Español](README_ES.md)
 
 ---
 

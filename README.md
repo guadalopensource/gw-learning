@@ -156,7 +156,7 @@ pip install gwpy bilby pycbc astropy
 - [KAGRA](https://gwcenter.icrr.u-tokyo.ac.jp/en/) - Japanese detector
 
 ### Educational Resources
-- [GWOSC Learning Paths](https://gwosc.org/education/) - Step-by-step tutorials
+- [GWOSC Learning Paths](https://gwosc.org/tutorials/) - Step-by-step tutorials
 - [LIGO Data Analysis Tutorials](https://www.ligo.caltech.edu/page/ligo-data) - Data analysis guides
 - [Open Data Workshops](https://ask.igwn.org/c/open-data-workshop/5) - Community workshops
 

@@ -1,8 +1,18 @@
-## About This Repository
+# 🌌 GW Learning: Gravitational Wave Data Science Journey
 
-This repository documents my personal learning journey into the fascinating world of **Gravitational Wave (GW) Astronomy and Data Science**, with the goal of contributing to the [IGWN (International Gravitational-Wave Observatory Network)](https://ask.igwn.org/) community.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Status: Active](https://img.shields.io/badge/status-active-brightgreen.svg)](https://ask.igwn.org/)
 
-### Purpose
+**Español:** [Ver versión en español](#-aprendizaje-de-ondas-gravitacionales-viaje-de-ciencia-de-datos)
+
+---
+
+## 📌 About This Repository
+
+This repository documents **Ander DE ABRISQUETA RANGEL's** personal learning journey into the fascinating world of **Gravitational Wave (GW) Astronomy and Data Science**, with the goal of contributing to the [IGWN (International Gravitational-Wave Observatory Network)](https://ask.igwn.org/) community.
+
+### 🎯 Purpose
 
 This is a **structured learning path** that combines:
 - **Physics fundamentals** (from a custom astrophysics math course)
@@ -11,3 +21,115 @@ This is a **structured learning path** that combines:
 - **Community contribution** (ask.igwn.org, open-source projects)
 
 The journey is divided into **4 phases over 12 months**, with approximately **6 hours of weekly dedication**.
+
+---
+
+## 🚀 Project Structure
+
+gw-learning/
+├── README.md                  # This file (English & Spanish)
+├── LICENSE                   # MIT License
+├── .gitignore                # Git ignore rules
+│
+├── docs/                     # Documentation and notes
+│   ├── physics_notes.md       # Physics concepts and formulas
+│   ├── data_science_notes.md # Data analysis techniques
+│   └── resources.md          # Learning resources and references
+│
+├── notebooks/                # Jupyter notebooks by week
+│   ├── week01_trigonometry/   # Week 1: Trigonometry
+│   │   ├── semana1_trigonometria.ipynb
+│   │   └── README.md
+│   ├── week02_vectors/        # Week 2: Vectors
+│   │   ├── semana2_vectores.ipynb
+│   │   └── README.md
+│   └── ...
+│
+├── modules/                  # Python modules
+│   ├── gravitation_utils.py  # Gravitation calculations
+│   ├── relativity_utils.py  # Special relativity functions
+│   └── gw_utils.py          # Gravitational wave utilities
+│
+├── projects/                # Integrator projects
+│   ├── level0_planetary_motion/
+│   ├── level1_solar_system/
+│   └── level2_relativity_explorer/
+│
+├── data/                    # Sample datasets
+│   ├── gwosc/               # GWOSC data
+│   └── simulations/         # Simulation data
+│
+└── references/              # Reference materials
+├── curso-astrofisica.pdf # Original astrophysics course
+└── papers/              # Research papers
+
+---
+
+## 🎓 Learning Phases
+
+### Phase 1: Mathematical and Physical Foundations (Weeks 1-12)
+**Objective:** Refresh physics and mathematics fundamentals with computational applications.
+
+| Week | Topic | Focus | Deliverables |
+|------|-------|-------|--------------|
+| 1 | Trigonometry | Basic functions, Python implementation | `semana1_trigonometria.ipynb` |
+| 2 | Vectors | 2D/3D operations, computational implementation | `semana2_vectores.ipynb`, vector functions |
+| 3 | Differential Calculus | Derivatives, applications to physics | `semana3_calculo_diferencial.ipynb` |
+| 4 | Integral Calculus | Integrals, area calculations | `semana4_calculo_integral.ipynb` |
+| 5 | **Level 0 Project** | Planetary motion simulator | `proyecto_nivel0_simulador_planetario.ipynb` |
+| 6-12 | Newtonian Gravitation, Kepler's Laws, Special Relativity | Physics fundamentals | Weekly notebooks + projects |
+
+### Phase 2: Gravitational Wave Physics (Weeks 13-24)
+- General Relativity fundamentals
+- Gravitational wave theory
+- Detection principles (LIGO, Virgo, KAGRA)
+- Black holes and compact objects
+
+### Phase 3: Data Engineering for GW (Weeks 25-36)
+- GWOSC data access and analysis
+- GWpy, Bilby, PyCBC tools
+- Machine learning for signal detection
+- Data visualization and pipelines
+
+### Phase 4: Community Contribution (Weeks 37-48+)
+- Participation in [ask.igwn.org](https://ask.igwn.org/)
+- Contributions to open-source GW projects
+- Collaboration with IGWN researchers
+- Development of tools for the community
+
+---
+
+## 🛠️ Technical Stack
+
+### Core Technologies
+- **Language:** Python 3.8+
+- **Notebooks:** Jupyter Notebook / JupyterLab
+- **Version Control:** Git & GitHub
+
+### Key Libraries
+
+| Category | Libraries | Purpose |
+|----------|-----------|---------|
+| Numerical | NumPy, SciPy | Mathematical computations, ODE solving |
+| Visualization | Matplotlib, Seaborn, Plotly | Data and function plotting |
+| Data Analysis | Pandas | Data manipulation and analysis |
+| GW Analysis | GWpy, Bilby, PyCBC | Gravitational wave data analysis |
+| Machine Learning | Scikit-learn, TensorFlow | Signal detection, classification |
+| Animation | Matplotlib Animation | Dynamic visualizations |
+
+### Development Environment Setup
+```bash
+# Create virtual environment
+python -m venv gw-env
+
+# Activate (Linux/Mac)
+source gw-env/bin/activate
+
+# Activate (Windows)
+gw-env\Scripts\activate
+
+# Install core dependencies
+pip install numpy scipy matplotlib jupyter pandas
+
+# Install GW-specific packages
+pip install gwpy bilby pycbc astropy

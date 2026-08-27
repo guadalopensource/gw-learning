@@ -26,6 +26,7 @@ The journey is divided into **4 phases over 12 months**, with approximately **6 
 
 ## 🚀 Project Structure
 
+```
 gw-learning/
 ├── README.md                  # This file (English & Spanish)
 ├── LICENSE                   # MIT License
@@ -60,10 +61,9 @@ gw-learning/
 │   └── simulations/         # Simulation data
 │
 └── references/              # Reference materials
-├── curso-astrofisica.pdf # Original astrophysics course
-└── papers/              # Research papers
-
----
+    ├── curso-astrofisica.pdf # Original astrophysics course
+    └── papers/              # Research papers
+```
 
 ## 🎓 Learning Phases
 

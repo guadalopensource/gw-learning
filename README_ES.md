@@ -1,4 +1,4 @@
-# 🌌 Viaje de Aprendizaje de Ondas Gravitacionales: Ciencia de Datos
+# 🌌 Aprendizaje GW: Viaje Científico hacia los Datos de Ondas Gravitacionales
 
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)

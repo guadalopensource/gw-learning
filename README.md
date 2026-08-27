@@ -10,7 +10,7 @@
 
 ## 📌 About This Repository
 
-This repository documents **Ander DE ABRISQUETA RANGEL's** personal learning journey into the fascinating world of **Gravitational Wave (GW) Astronomy and Data Science**, with the goal of contributing to the [IGWN (International Gravitational-Wave Observatory Network)](https://ask.igwn.org/) community.
+This repository documents my personal learning journey into the fascinating world of **Gravitational Wave (GW) Astronomy and Data Science**, with the goal of contributing to the [IGWN (International Gravitational-Wave Observatory Network)](https://ask.igwn.org/) community.
 
 ### 🎯 Purpose
 

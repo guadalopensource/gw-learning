@@ -118,7 +118,8 @@ gw-learning/
 | Animation | Matplotlib Animation | Dynamic visualizations |
 
 ### Development Environment Setup
-```bash
+```
+bash
 # Create virtual environment
 python -m venv gw-env
 
@@ -133,3 +134,64 @@ pip install numpy scipy matplotlib jupyter pandas
 
 # Install GW-specific packages
 pip install gwpy bilby pycbc astropy
+```
+
+## 📖 How to Use This Repository
+
+### For Learners
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/guadalopensource/gw-learning.git
+   cd gw-learning
+
+---
+
+## 🌍 Learning Resources
+
+### Official Resources
+- [IGWN Discussion Forum](https://ask.igwn.org/) - Community discussions
+- [GWOSC (Gravitational Wave Open Science Center)](https://gwosc.org/) - Open data and tutorials
+- [LIGO Scientific Collaboration](https://www.ligo.org/) - Official LIGO website
+- [Virgo Collaboration](https://www.virgo-gw.eu/) - Official Virgo website
+- [KAGRA](https://gwcenter.icrr.u-tokyo.ac.jp/en/) - Japanese detector
+
+### Educational Resources
+- [GWOSC Learning Paths](https://gwosc.org/education/) - Step-by-step tutorials
+- [LIGO Data Analysis Tutorials](https://www.ligo.caltech.edu/page/ligo-data) - Data analysis guides
+- [Open Data Workshops](https://ask.igwn.org/c/open-data-workshop/5) - Community workshops
+
+### Recommended Books
+- "Gravitational-Wave Physics and Astronomy" - Jolien D.E. Creighton & Warren G. Anderson
+- "Computational Physics" - Nicholas J. Giordano
+- "Data Analysis for Scientists and Engineers" - Edward L. Robinson
+
+## 🤝 Community and Support
+
+### Join the Conversation
+- **ask.igwn.org:** [Data Analysis Category](https://ask.igwn.org/c/data-analysis/6)
+- **Twitter:** Follow [@LIGO](https://twitter.com/LIGO), [@ego_virgo](https://twitter.com/ego_virgo)
+
+### Get Help
+1. Check the documentation in this repository
+2. Search ask.igwn.org for similar questions
+3. Ask a new question in the appropriate category
+4. Review GWOSC tutorials for data analysis questions
+
+## 📜 License
+
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+
+## 🙏 Acknowledgments
+
+- **IGWN Community:** For providing open data and educational resources
+- **GWOSC Team:** For maintaining the Gravitational Wave Open Science Center
+- **LIGO/Virgo/KAGRA Collaborations:** For advancing gravitational wave astronomy
+- **Open Source Community:** For developing the tools used in this project
+
+## 📧 Contact
+
+**Ander DE ABRISQUETA RANGEL**
+
+- GitHub: [guadalopensource](https://github.com/guadalopensource)
+- ask.igwn.org: [Profile](https://ask.igwn.org/)
+- Repository: [guadalopensource/gw-learning](https://github.com/guadalopensource/gw-learning)

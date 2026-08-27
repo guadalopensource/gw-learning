@@ -26,7 +26,7 @@ El viaje está dividido en **4 fases durante 12 meses**, con aproximadamente **6
 
 ## 🚀 Estructura del Proyecto
 
----
+```
 
 gw-learning/
 ├── README.md                  # Versión en inglés
@@ -98,7 +98,7 @@ gw-learning/
     ├── curso-astrofisica.pdf # Curso original de astrofísica
     └── papers/              # Artículos de investigación
 
----
+```
 
 ## 🎓 Fases de Aprendizaje
 

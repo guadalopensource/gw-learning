@@ -1,4 +1,4 @@
-# 🌌 Aprendizaje de Ondas Gravitacionales: Viaje de Ciencia de Datos
+# 🌌 Viaje de Aprendizaje de Ondas Gravitacionales: Ciencia de Datos
 
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -166,7 +166,8 @@ gw-learning/
 
 ### Entorno de Desarrollo
 
-```bash
+```
+bash
 # Crear entorno virtual
 python -m venv gw-env
 
@@ -181,3 +182,66 @@ pip install numpy scipy matplotlib jupyter pandas
 
 # Instalar paquetes específicos de GW
 pip install gwpy bilby pycbc astropy
+```
+## 📖 Cómo Usar Este Repositorio
+
+### Para Estudiantes
+
+1. **Clona el repositorio:**
+   ```bash
+   git clone https://github.com/guadalopensource/gw-learning.git
+   cd gw-learning
+
+---
+
+## 🌍 Recursos de Aprendizaje
+
+### Recursos Oficiales
+- [Foro de Discusión IGWN](https://ask.igwn.org/) - Discusiones comunitarias
+- [GWOSC (Centro de Ciencia Abierta de Ondas Gravitacionales)](https://gwosc.org/) - Datos abiertos y tutoriales
+- [Colaboración Científica LIGO](https://www.ligo.org/) - Sitio oficial de LIGO
+- [Colaboración Virgo](https://www.virgo-gw.eu/) - Sitio oficial de Virgo
+- [KAGRA](https://gwcenter.icrr.u-tokyo.ac.jp/en/) - Detector japonés
+
+### Recursos Educativos
+- [Caminos de Aprendizaje GWOSC](https://gwosc.org/education/) - Tutoriales paso a paso
+- [Tutoriales de Análisis de Datos LIGO](https://www.ligo.caltech.edu/page/ligo-data) - Guías de análisis de datos
+- [Talleres de Datos Abiertos](https://ask.igwn.org/c/open-data-workshop/5) - Talleres comunitarios
+
+### Libros Recomendados
+- "Gravitational-Wave Physics and Astronomy" - Jolien D.E. Creighton & Warren G. Anderson
+- "Computational Physics" - Nicholas J. Giordano
+- "Data Analysis for Scientists and Engineers" - Edward L. Robinson
+
+## 🤝 Comunidad y Soporte
+
+### Únete a la Conversación
+- **ask.igwn.org:** [Categoría de Análisis de Datos](https://ask.igwn.org/c/data-analysis/6)
+- **Twitter:** Sigue [@LIGO](https://twitter.com/LIGO), [@ego_virgo](https://twitter.com/ego_virgo)
+
+### Obtén Ayuda
+1. **Revisa la documentación** en este repositorio
+2. **Busca en ask.igwn.org** preguntas similares
+3. **Haz una nueva pregunta** en la categoría apropiada
+4. **Revisa los tutoriales de GWOSC** para preguntas de análisis de datos
+
+## 📜 Licencia
+
+Este proyecto está licenciado bajo la **Licencia MIT** - ver el archivo [LICENSE](LICENSE) para más detalles.
+
+## 🙏 Reconocimientos
+
+- **Comunidad IGWN:** Por proporcionar datos abiertos y recursos educativos
+- **Equipo GWOSC:** Por mantener el Centro de Ciencia Abierta de Ondas Gravitacionales
+- **Colaboraciones LIGO/Virgo/KAGRA:** Por avanzar en la astronomía de ondas gravitacionales
+- **Comunidad de Código Abierto:** Por desarrollar las herramientas utilizadas en este proyecto
+
+## 📧 Contacto
+
+**Ander DE ABRISQUETA RANGEL**
+
+- GitHub: [guadalopensource](https://github.com/guadalopensource)
+- ask.igwn.org: [Perfil](https://ask.igwn.org/)
+- Repositorio: [guadalopensource/gw-learning](https://github.com/guadalopensource/gw-learning)
+
+

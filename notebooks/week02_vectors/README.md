@@ -74,7 +74,7 @@ Esta semana aplica vectores y trigonometría a problemas clásicos de física: l
 
 1. **Open the Notebook / Abrir el Notebook:**
    - Launch Jupyter Notebook or JupyterLab. / Iniciar Jupyter Notebook o JupyterLab.
-   - Navigate to `notebboks/week02_vectors/week02_vectors.ipynb`. / Navegar a `notebboks/week02_vectors/week02_vectors.ipynb`.
+   - Navigate to `notebooks/week02_vectors/week02_vectors.ipynb`. / Navegar a `notebooks/week02_vectors/week02_vectors.ipynb`.
 
 2. **Run the Cells / Ejecutar las Celdas:**
    - Execute the cells in order (Cell → Run All). / Ejecutar las celdas en orden (Celda → Ejecutar Todas).

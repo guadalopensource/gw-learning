@@ -29,74 +29,34 @@ El viaje está dividido en **4 fases durante 12 meses**, con aproximadamente **6
 ```
 
 gw-learning/
-├── README.md                  # Versión en inglés
-├── README_ES.md               # Versión en español (este archivo)
+├── AGENTS.md                 # Convenciones, registro de progreso e instrucciones para agentes
+├── CHANGELOG.md              # Historial del repositorio
+├── README.md                 # Versión en inglés
+├── README_ES.md              # Este archivo (español)
 ├── LICENSE                   # Licencia MIT
+├── requirements.txt          # Dependencias fijadas (desde gw-env)
 ├── .gitignore                # Reglas de git ignore
+├── gw-env/                   # Entorno virtual de Python (git-ignored)
 │
-├── docs/                     # Documentación y notas
-│   ├── physics_notes.md       # Conceptos y fórmulas de física
-│   ├── data_science_notes.md # Técnicas de análisis de datos
-│   └── resources.md          # Recursos y referencias de aprendizaje
-│
-├── notebooks/                # Notebooks de Jupyter por semana
-│   ├── week01_trigonometry/   # Semana 1: Trigonometría
-│   │   ├── semana1_trigonometria.ipynb
-│   │   └── README.md
-│   ├── week02_vectors/        # Semana 2: Vectores
-│   │   ├── semana2_vectores.ipynb
-│   │   └── README.md
-│   ├── week03_calculus_diff/  # Semana 3: Cálculo Diferencial
-│   │   ├── semana3_calculo_diferencial.ipynb
-│   │   └── README.md
-│   ├── week04_calculus_int/   # Semana 4: Cálculo Integral
-│   │   ├── semana4_calculo_integral.ipynb
-│   │   └── README.md
-│   ├── week05_project_level0/# Semana 5: Proyecto Integrador Nivel 0
-│   │   ├── proyecto_nivel0_simulador_planetario.ipynb
-│   │   └── README.md
-│   ├── week06_gravitation/   # Semana 6: Gravitación Newtoniana
-│   │   ├── semana6_gravitacion.ipynb
-│   │   └── gravitation_utils.py
-│   ├── week07_energy_momentum/ # Semana 7: Energía y Momento Angular
-│   │   ├── semana7_energia_momento.ipynb
-│   │   └── README.md
-│   ├── week08_kepler/         # Semana 8: Leyes de Kepler
-│   │   ├── semana8_kepler.ipynb
-│   │   └── README.md
-│   ├── week09_project_level1/# Semana 9: Proyecto Integrador Nivel 1
-│   │   ├── proyecto_nivel1_sistema_solar.ipynb
-│   │   └── README.md
-│   ├── week10_relativity/     # Semana 10: Relatividad Especial
-│   │   ├── semana10_relatividad_especial.ipynb
-│   │   └── relativity_utils.py
-│   ├── week11_lorentz/        # Semana 11: Transformaciones de Lorentz
-│   │   ├── semana11_lorentz_efectos.ipynb
-│   │   └── README.md
-│   └── week12_energy_rel/     # Semana 12: Energía Relativista
-│       ├── semana12_energia_relativista.ipynb
-│       └── proyecto_nivel2_relatividad.ipynb
-│
-├── modules/                  # Módulos de Python
-│   ├── gravitation_utils.py  # Cálculos de gravitación
-│   ├── relativity_utils.py  # Funciones de relatividad especial
-│   └── gw_utils.py          # Utilidades para ondas gravitacionales
-│
-├── projects/                # Proyectos integradores
-│   ├── level0_planetary_motion/
-│   │   └── ...
-│   ├── level1_solar_system/
-│   │   └── ...
-│   └── level2_relativity_explorer/
-│       └── ...
-│
-├── data/                    # Datasets de ejemplo
-│   ├── gwosc/               # Datos de GWOSC
-│   └── simulations/         # Datos de simulaciones
-│
-└── references/              # Materiales de referencia
-    ├── curso-astrofisica.pdf # Curso original de astrofísica
-    └── papers/              # Artículos de investigación
+└── notebooks/                # Notebooks de Jupyter por semana (una carpeta por semana)
+    ├── week01_trigonometry/  # Semana 1: Trigonometría y Operaciones Vectoriales
+    │   ├── week01_trigonometry.ipynb
+    │   └── README.md
+    ├── week02_vectors/       # Semana 2: Vectores en Física y Movimiento Gravitacional
+    │   ├── week02_vectors.ipynb
+    │   └── README.md
+    ├── week03_calculus_diff/ # Semana 3: Cálculo Diferencial y Propagación de Ondas
+    │   ├── week03_calculus_diff.ipynb
+    │   └── README.md
+    └── week04_integration/   # Semana 4: Cálculo Integral e Integración Numérica
+        ├── week04_integration.ipynb
+        └── README.md
+
+# Planificado (aún no creado):
+#   modules/    — módulos Python reutilizables (gravitation_utils.py, gw_utils.py, ...)
+#   projects/   — proyectos integradores (level0_planetary_motion, level1_solar_system, ...)
+#   data/       — datasets de ejemplo (gwosc/, simulations/)
+#   references/ — curso-astrofisica.pdf, papers/
 
 ```
 
@@ -107,18 +67,12 @@ gw-learning/
 
 | Semana | Tema | Enfoque | Entregables |
 |--------|------|---------|-------------|
-| 1 | Trigonometría | Funciones básicas, implementación en Python | `semana1_trigonometria.ipynb` |
-| 2 | Vectores | Operaciones 2D/3D, implementación computacional | `semana2_vectores.ipynb`, funciones vectoriales |
-| 3 | Cálculo Diferencial | Derivadas, aplicaciones a física | `semana3_calculo_diferencial.ipynb` |
-| 4 | Cálculo Integral | Integrales, cálculos de área | `semana4_calculo_integral.ipynb` |
+| 1 | Trigonometría y Operaciones Vectoriales | Funciones básicas, producto escalar, implementación en Python | `week01_trigonometry.ipynb` |
+| 2 | Vectores en Física | Operaciones 2D/3D, movimiento circular, velocidad de escape | `week02_vectors.ipynb`, funciones vectoriales |
+| 3 | Cálculo Diferencial y Ondas | Derivadas, propagación de ondas, diferenciación numérica | `week03_calculus_diff.ipynb` |
+| 4 | Cálculo Integral e Integración Numérica | Integrales, cinemática, métodos de cuadratura | `week04_integration.ipynb` |
 | 5 | **Proyecto Nivel 0** | Simulador de movimiento planetario | `proyecto_nivel0_simulador_planetario.ipynb` |
-| 6 | Gravitación Newtoniana | Ley de gravitación universal | `semana6_gravitacion.ipynb`, `gravitation_utils.py` |
-| 7 | Energía y Momento Angular | Energía en órbitas, 2da Ley de Kepler | `semana7_energia_momento.ipynb` |
-| 8 | Leyes de Kepler | Movimiento planetario, mecánica orbital | `semana8_kepler.ipynb` |
-| 9 | **Proyecto Nivel 1** | Simulador completo del sistema solar | `proyecto_nivel1_sistema_solar.ipynb` |
-| 10 | Relatividad Especial | Postulados, transformaciones de Lorentz | `semana10_relatividad_especial.ipynb`, `relativity_utils.py` |
-| 11 | Efectos de Lorentz | Dilatación temporal, contracción espacial | `semana11_lorentz_efectos.ipynb` |
-| 12 | Energía y Momento Relativistas | Relación energía-momento | `semana12_energia_relativista.ipynb`, Proyecto Nivel 2 |
+| 6-12 | Gravitación Newtoniana, Leyes de Kepler, Relatividad Especial | Fundamentos de física | Notebooks semanales + proyectos |
 
 ### Fase 2: Física de Ondas Gravitacionales (Semanas 13-24)
 **Objetivo:** Dominar la teoría de las ondas gravitacionales y su detección.

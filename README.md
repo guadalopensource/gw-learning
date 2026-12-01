@@ -28,41 +28,34 @@ The journey is divided into **4 phases over 12 months**, with approximately **6 
 
 ```
 gw-learning/
-├── README.md                  # This file (English & Spanish)
+├── AGENTS.md                 # Conventions, progress log, and agent instructions
+├── CHANGELOG.md              # Release-style history of the repository
+├── README.md                 # This file (English)
+├── README_ES.md              # Spanish version
 ├── LICENSE                   # MIT License
+├── requirements.txt          # Pinned dependencies (from gw-env)
 ├── .gitignore                # Git ignore rules
+├── gw-env/                   # Python virtual environment (git-ignored)
 │
-├── docs/                     # Documentation and notes
-│   ├── physics_notes.md       # Physics concepts and formulas
-│   ├── data_science_notes.md # Data analysis techniques
-│   └── resources.md          # Learning resources and references
-│
-├── notebooks/                # Jupyter notebooks by week
-│   ├── week01_trigonometry/   # Week 1: Trigonometry
-│   │   ├── semana1_trigonometria.ipynb
-│   │   └── README.md
-│   ├── week02_vectors/        # Week 2: Vectors
-│   │   ├── semana2_vectores.ipynb
-│   │   └── README.md
-│   └── ...
-│
-├── modules/                  # Python modules
-│   ├── gravitation_utils.py  # Gravitation calculations
-│   ├── relativity_utils.py  # Special relativity functions
-│   └── gw_utils.py          # Gravitational wave utilities
-│
-├── projects/                # Integrator projects
-│   ├── level0_planetary_motion/
-│   ├── level1_solar_system/
-│   └── level2_relativity_explorer/
-│
-├── data/                    # Sample datasets
-│   ├── gwosc/               # GWOSC data
-│   └── simulations/         # Simulation data
-│
-└── references/              # Reference materials
-    ├── curso-astrofisica.pdf # Original astrophysics course
-    └── papers/              # Research papers
+└── notebooks/                # Jupyter notebooks by week (one folder per week)
+    ├── week01_trigonometry/  # Week 1: Trigonometry & Vector Operations
+    │   ├── week01_trigonometry.ipynb
+    │   └── README.md
+    ├── week02_vectors/       # Week 2: Vectors in Physics & Gravitational Motion
+    │   ├── week02_vectors.ipynb
+    │   └── README.md
+    ├── week03_calculus_diff/ # Week 3: Differential Calculus & Wave Propagation
+    │   ├── week03_calculus_diff.ipynb
+    │   └── README.md
+    └── week04_integration/   # Week 4: Integral Calculus & Numerical Integration
+        ├── week04_integration.ipynb
+        └── README.md
+
+# Planned (not yet created):
+#   modules/   — reusable Python modules (gravitation_utils.py, gw_utils.py, ...)
+#   projects/  — integrator projects (level0_planetary_motion, level1_solar_system, ...)
+#   data/      — sample datasets (gwosc/, simulations/)
+#   references/ — curso-astrofisica.pdf, papers/
 ```
 
 ## 🎓 Learning Phases
@@ -72,10 +65,10 @@ gw-learning/
 
 | Week | Topic | Focus | Deliverables |
 |------|-------|-------|--------------|
-| 1 | Trigonometry | Basic functions, Python implementation | `semana1_trigonometria.ipynb` |
-| 2 | Vectors | 2D/3D operations, computational implementation | `semana2_vectores.ipynb`, vector functions |
-| 3 | Differential Calculus | Derivatives, applications to physics | `semana3_calculo_diferencial.ipynb` |
-| 4 | Integral Calculus | Integrals, area calculations | `semana4_calculo_integral.ipynb` |
+| 1 | Trigonometry & Vector Operations | Basic functions, dot product, Python implementation | `week01_trigonometry.ipynb` |
+| 2 | Vectors in Physics | 2D/3D operations, circular motion, escape velocity | `week02_vectors.ipynb`, vector functions |
+| 3 | Differential Calculus & Waves | Derivatives, wave propagation, numerical differentiation | `week03_calculus_diff.ipynb` |
+| 4 | Integral Calculus & Numerical Integration | Integrals, kinematics, quadrature methods | `week04_integration.ipynb` |
 | 5 | **Level 0 Project** | Planetary motion simulator | `proyecto_nivel0_simulador_planetario.ipynb` |
 | 6-12 | Newtonian Gravitation, Kepler's Laws, Special Relativity | Physics fundamentals | Weekly notebooks + projects |
 

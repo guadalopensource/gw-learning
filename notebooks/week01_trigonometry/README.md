@@ -60,7 +60,7 @@ Esta semana se enfoca en conceptos fundamentales de trigonometría y operaciones
 
 1. **Open the Notebook / Abrir el Notebook:**
    - Launch Jupyter Notebook or JupyterLab. / Iniciar Jupyter Notebook o JupyterLab.
-   - Navigate to `notebboks/week01_trigonometry/week01_trigonometry.ipynb`. / Navegar a `notebboks/week01_trigonometry/week01_trigonometry.ipynb`.
+   - Navigate to `notebooks/week01_trigonometry/week01_trigonometry.ipynb`. / Navegar a `notebooks/week01_trigonometry/week01_trigonometry.ipynb`.
 
 2. **Run the Cells / Ejecutar las Celdas:**
    - Execute the cells in order (Cell → Run All). / Ejecutar las celdas en orden (Celda → Ejecutar Todas).
